@@ -3,19 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tea House</title>
-    <link rel="stylesheet" href="style.css">
 
-    <!-- Tailwind cdn -->
+    <!--Title and Logo pic -->
+    <title>Tea House</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,
+    opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" 
+    rel="stylesheet">
+
+    <!--Tailwind & Daisy UI-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <!-- Fontawesome cdn -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
-    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" 
-    referrerpolicy="no-referrer" />
+    <!--Fontawesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 
+    <!--StyleSheet-->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     
+    <!--Hero Section-->
+    <section>
+
+        <div class="max-w-[1250px] flex justify-between mx-auto mt-10">
+
+            <div class="space-y-5">
+                <h2 class="font-bold text-[60px] text-black">
+                    It's good <br> tea time at The <br> Tea House
+                </h2>
+
+                <p class="text-[#777777] text-[18px]">Tea and Botanical Solutions 
+                    Supplier Give Optimum <br> Satisfaction To Your Taste Buds.
+                </p>
+
+                <button class="
+                btn btn-soft text-xl text-white p-8 bg-gradient-to-r
+                from-[#ff8938] to-[#ff0000] rounded-xl">
+                    Explore More <img src="images/arrow.png" alt="Arrow Pic">
+                </button>
+            </div>
+
+            <div>
+                <img class="relative top-[50px]" src="images/banner.png" alt="Hero Pic">
+
+                <div class="bg-[#FFFFFF] absolute
+                w-[255px] h-[100px] flex justify-evenly items-center shadow-md
+                border-gray-400 rounded-xl -mt-18 mx-18 p-2">     
+
+                    <span>
+                        <i class="fa-solid fa-star text-5xl text-yellow-400"></i>
+                    </span>
+
+                    <div>
+                        <p class="font-bold text-3xl">5.00</p>
+                        <p class="text-[#777777]">Trust Pilot Ratings</p>
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+
+
+    </section>
 </body>
 </html>
